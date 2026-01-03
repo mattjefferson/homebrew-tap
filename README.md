@@ -11,7 +11,7 @@ brew install mattjefferson/tap/<formula>
 
 ## Formulae
 
-- todoist-cli
+- todi
 
 ## Maintenance
 
